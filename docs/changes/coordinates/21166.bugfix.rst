@@ -1,0 +1,1 @@
+Fixed ``offset_by`` returning a scalar latitude when only the longitude is an array; both outputs now follow numpy broadcasting.
